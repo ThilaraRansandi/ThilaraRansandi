@@ -1,24 +1,25 @@
-# Hi, I'm Thilara Ransandi Karunathilaka 👋
+# Hi there, I'm Thilara Ransandi Karunathilaka 👋
 
-**B.Sc. (Hons) in Information Technology (Data Science) @ SLIIT**  
-Data Science · Analytics · Business Intelligence & Power BI
+I'm a **BSc (Hons) Information Technology undergraduate specializing in Data Science** at **SLIIT**, passionate about **Data Science, Machine Learning, and Artificial Intelligence**. I enjoy turning raw data into clear insights and building practical, data-driven applications for real-world problems.
 
 ---
 
 ## About Me
 
 * 📊 Focused on turning raw data into actionable insights, predictive models, and clear Power BI dashboards.
-* 🎓 Undergraduate at **SLIIT** specializing in Data Science (`IT3101` Data Warehousing & BI, `IT3091` Machine Learning).
+* 🔭 Currently exploring **Data Warehousing, Business Intelligence, Machine Learning**, and scalable web applications
+- 🌱 Continuously strengthening skills in **Python, R, SQL, Maachine Learning**, and **Power BI**
 * 📍 Sri Lanka · 📫 Open to Data Science, Data Analytics, and BI opportunities.
 
 ---
 
 ## Featured Projects
 
-| Project | Summary & Impact | Tech Stack |
-| :--- | :--- | :--- |
-| **Olist E-Commerce DW & BI** | End-to-end BI solution on ~100K orders (98K orders, $13.45M revenue): 4 SSIS packages, SQL Server fact constellation (`Fact_Sales` & `Fact_OrderFulfilment`), 16 validation checks, SSAS cube, and 3-page Power BI dashboard. | SQL Server 2025, T-SQL, SSIS, C#, SSAS, Power BI |
-| **Bank Marketing Campaign Response Prediction** | Ranked term-deposit call lists on 8,236 test clients using a tuned Random Forest (`PR-AUC 0.496`, `ROC-AUC 0.814`), reaching **67% of subscribers** by calling the top **20%** (**3.3×** lift: 11.3% → 37.7% conversion with 80% fewer calls). | Python, Scikit-learn, XGBoost, SHAP, Jupyter |
+- **Olist E-Commerce Data Warehouse & BI Solution** [View Repository](https://github.com/ThilaraRansandi/Olist-Data-Warehouse-BI-Solution)
+  End-to-end SQL Server data warehouse from 9 linked e-commerce source files using **SSIS** for ETL, a **galaxy schema**, and an **SSAS cube**, paired with a 3-page interactive **Power BI** KPI dashboard.
+
+- **Bank Marketing Campaign Response Prediction** [View Repository](https://github.com/ThilaraRansandi/Bank-Marketing-Campaign-Response-Prediction)
+  End-to-end machine learning project predicting bank term deposit subscriptions using the UCI Bank Marketing dataset. Built with Python and scikit-learn, featuring robust data preprocessing, model comparison (Logistic Regression, Decision Trees, Random Forest, XGBoost), and business decision threshold tuning.
 
 ---
 
@@ -54,7 +55,7 @@ Data Science · Analytics · Business Intelligence & Power BI
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-ThilaraRansandi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThilaraRansandi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ThilaraRansandi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ThilaraRansandi)## Hi there 👋
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ThilaraRansandi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ThilaraRansandi)
 
 <!--
 **ThilaraRansandi/ThilaraRansandi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
