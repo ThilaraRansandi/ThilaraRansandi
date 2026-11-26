@@ -16,10 +16,10 @@
 
 ## Featured Projects
 
-- **Olist E-Commerce Data Warehouse & BI Solution** [View Repository](https://github.com/ThilaraRansandi/Olist-Data-Warehouse-BI-Solution)<br>
+- 🗄️ **Olist E-Commerce Data Warehouse & BI Solution** [View Repository](https://github.com/ThilaraRansandi/Olist-Data-Warehouse-BI-Solution)<br>
    End-to-end SQL Server data warehouse from 9 linked e-commerce source files using **SSIS** for ETL, a **galaxy schema**, and an **SSAS cube**, paired with a 3-page interactive **Power BI** KPI dashboard.
 
-- **Bank Marketing Campaign Response Prediction** [View Repository](https://github.com/ThilaraRansandi/Bank-Marketing-Campaign-Response-Prediction)<br>
+- 🤖 **Bank Marketing Campaign Response Prediction** [View Repository](https://github.com/ThilaraRansandi/Bank-Marketing-Campaign-Response-Prediction)<br>
   End-to-end machine learning project predicting bank term deposit subscriptions using the UCI Bank Marketing dataset. Built with Python and scikit-learn, featuring robust data preprocessing, model comparison (Logistic Regression, Decision Trees, Random Forest, XGBoost), and business decision threshold tuning.
 
 ---
