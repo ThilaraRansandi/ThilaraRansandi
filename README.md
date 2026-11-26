@@ -6,10 +6,10 @@
 
 ## About Me
 
-- 🎓 **BSc (Hons) in IT (Specializing in Data Science)** undergraduate at **SLIIT**
-- 📊 Focused on turning raw data into actionable insights, predictive models, and clear **Power BI** dashboards
+* 🎓 **BSc (Hons) in IT (Specializing in Data Science)** undergraduate at **SLIIT**
+* 📊 Focused on turning raw data into actionable insights, predictive models, and clear **Power BI** dashboards
 * 🔭 Currently exploring **Data Warehousing, Business Intelligence, Machine Learning**, and scalable web applications
-- 🌱 Continuously strengthening skills in **Python, R, SQL, Maachine Learning**, and **Power BI**
+* 🌱 Continuously strengthening skills in **Python, R, SQL, Maachine Learning**, and **Power BI**
 * 📍 Sri Lanka · 📫 Open to Data Science, Data Analytics, and BI opportunities.
 
 ---
@@ -17,10 +17,10 @@
 ## Featured Projects
 
 - **Olist E-Commerce Data Warehouse & BI Solution** [View Repository](https://github.com/ThilaraRansandi/Olist-Data-Warehouse-BI-Solution)
-- End-to-end SQL Server data warehouse from 9 linked e-commerce source files using **SSIS** for ETL, a **galaxy schema**, and an **SSAS cube**, paired with a 3-page interactive **Power BI** KPI dashboard.
+   End-to-end SQL Server data warehouse from 9 linked e-commerce source files using **SSIS** for ETL, a **galaxy schema**, and an **SSAS cube**, paired with a 3-page interactive **Power BI** KPI dashboard.
 
 - **Bank Marketing Campaign Response Prediction** [View Repository](https://github.com/ThilaraRansandi/Bank-Marketing-Campaign-Response-Prediction)
-- End-to-end machine learning project predicting bank term deposit subscriptions using the UCI Bank Marketing dataset. Built with Python and scikit-learn, featuring robust data preprocessing, model comparison (Logistic Regression, Decision Trees, Random Forest, XGBoost), and business decision threshold tuning.
+  End-to-end machine learning project predicting bank term deposit subscriptions using the UCI Bank Marketing dataset. Built with Python and scikit-learn, featuring robust data preprocessing, model comparison (Logistic Regression, Decision Trees, Random Forest, XGBoost), and business decision threshold tuning.
 
 ---
 
@@ -55,7 +55,8 @@
 
 ## Connect
 
-📫 [thilararansandi0716@gmail.com](mailto:thilararansandi0716@gmail.com) • 💼 [LinkedIn](https://www.linkedin.com/in/ThilaraRansandi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ThilaraRansandi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ThilaraRansandi)
+[![Email](https://img.shields.io/badge/Email-your.email%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thilararansandi0716@gmail.com)
 
 <!--
 **ThilaraRansandi/ThilaraRansandi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
